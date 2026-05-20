@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — FONTANKA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+  <header class="header">
+    <a href="index.html" class="header__logo">FONT<span>A</span>NKA</a>
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link">Главная</a>
+      <a href="services.html" class="header__nav-link">Меню</a>
+      <a href="services.html#schedule" class="header__nav-link">Расписание</a>
+      <a href="services.html#booking" class="header__nav-link">Бронирование</a>
+    </nav>
+    <a href="services.html#booking" class="header__btn btn">Забронировать</a>
+    <button class="header__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">Главная</a>
+    <a href="services.html" class="mobile-menu__link">Меню</a>
+    <a href="services.html#schedule" class="mobile-menu__link">Расписание</a>
+    <a href="services.html#booking" class="mobile-menu__link">Бронирование</a>
+  </div>
+
+  <main class="auth-page__main">
+    <div>
+
+      <div class="menu-tabs" style="border-bottom: 1px solid var(--color-border);">
+        <button class="menu-tab menu-tab--active" data-auth="register">Регистрация</button>
+        <button class="menu-tab" data-auth="login">Войти</button>
+      </div>
+
+      <div class="auth-box" id="panel-register">
+        <h1 class="auth-box__title">Новый аккаунт</h1>
+        <div id="reg-alert" class="alert"></div>
+        <form id="reg-form" class="form">
+          <div class="form__group">
+            <label class="form__label" for="reg-name">Имя</label>
+            <input class="form__input" type="text" name="name" id="reg-name" placeholder="Ваше имя">
+            <span id="err-name" class="form__error">Имя — минимум 2 символа</span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="reg-email">Email</label>
+            <input class="form__input" type="text" name="email" id="reg-email" placeholder="example@mail.ru">
+            <span id="err-email" class="form__error">Введите корректный email</span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="reg-pass">Пароль</label>
+            <input class="form__input" type="password" name="password" id="reg-pass" placeholder="Минимум 6 символов">
+            <span id="err-pass" class="form__error">Пароль — минимум 6 символов</span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="reg-pass2">Повтор пароля</label>
+            <input class="form__input" type="password" name="password2" id="reg-pass2" placeholder="Повторите пароль">
+            <span id="err-pass2" class="form__error">Пароли не совпадают</span>
+          </div>
+          <label class="form__checkbox">
+            <input type="checkbox" name="agree">
+            Согласен с обработкой персональных данных
+          </label>
+          <button type="submit" class="btn btn--primary">Зарегистрироваться</button>
+        </form>
+      </div>
+
+      <div class="auth-box" id="panel-login" style="display:none;">
+        <h1 class="auth-box__title">Вход</h1>
+        <div id="login-alert" class="alert"></div>
+        <form id="login-form" class="form">
+          <div class="form__group">
+            <label class="form__label" for="login-email">Email</label>
+            <input class="form__input" type="text" name="email" id="login-email" placeholder="example@mail.ru">
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="login-pass">Пароль</label>
+            <input class="form__input" type="password" name="password" id="login-pass" placeholder="Пароль">
+          </div>
+          <button type="submit" class="btn btn--primary">Войти</button>
+          <p class="form__hint">Нет аккаунта? <a href="#" id="go-register">Зарегистрироваться</a></p>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <div class="footer__logo">FONT<span>A</span>NKA</div>
+      <p class="footer__tagline">Кафе на Фонтанке с 2008</p>
+    </div>
+    <div class="footer__copy">&copy; 2026 FONTANKA. Все права защищены.</div>
+  </footer>
+
+  <div class="cookie" id="cookie-banner">
+    <p class="cookie__text">Мы используем файлы cookie для корректной работы сайта. Продолжая использование сайта, вы
+      соглашаетесь с их применением.</p>
+    <button class="cookie__btn" id="cookie-accept">Принять</button>
+  </div>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (getCurrentUser()) { window.location.href = 'account.html'; return; }
+
+      var tabs = document.querySelectorAll('[data-auth]');
+      var panels = {
+        register: document.getElementById('panel-register'),
+        login: document.getElementById('panel-login')
+      };
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) { t.classList.remove('menu-tab--active'); });
+          tab.classList.add('menu-tab--active');
+          Object.values(panels).forEach(function (p) { p.style.display = 'none'; });
+          panels[tab.dataset.auth].style.display = '';
+        });
+      });
+
+      document.getElementById('go-register').addEventListener('click', function (e) {
+        e.preventDefault();
+        tabs[0].click();
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FONTANKA — Кафе на Фонтанке</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header__logo">FONT<span>A</span>NKA</a>
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link header__nav-link--active">Главная</a>
+      <a href="services.html" class="header__nav-link">Меню</a>
+      <a href="services.html#schedule" class="header__nav-link">Расписание</a>
+      <a href="services.html#booking" class="header__nav-link">Бронирование</a>
+      <a href="registration.html" class="header__nav-link" id="account-link">Войти</a>
+    </nav>
+    <a href="services.html#booking" class="header__btn btn">Забронировать</a>
+    <button class="header__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">Главная</a>
+    <a href="services.html" class="mobile-menu__link">Меню</a>
+    <a href="services.html#schedule" class="mobile-menu__link">Расписание</a>
+    <a href="services.html#booking" class="mobile-menu__link">Бронирование</a>
+    <a href="registration.html" class="mobile-menu__link">Войти</a>
+  </div>
+
+  <main>
+
+
+    <section class="main-banner">
+      <img src="img/cafe-bg.jpg" alt="Интерьер кафе FONTANKA" class="main-banner__bg">
+      <div class="main-banner__content">
+        <div class="main-banner__since">С 2008 года</div>
+        <h1 class="main-banner__title">Кухня.<br>Атмосфера.<br>Фонтанка.</h1>
+        <div class="main-banner__actions">
+          <a href="services.html" class="btn btn--primary">Смотреть меню</a>
+          <a href="services.html#booking" class="btn btn--outline">Забронировать стол</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="events section">
+      <div class="section__head">
+        <span class="section__label">Ближайшие события</span>
+        <h2 class="section__title">Что нас ждёт</h2>
+      </div>
+      <div class="events__grid">
+        <article class="event-card">
+          <img src="img/djaz_bg.jpg" alt="Джазовый вечер" class="event-card__img">
+          <div class="event-card__date">22 мая · 19:00</div>
+          <h3 class="event-card__title">Джазовый вечер</h3>
+          <p class="event-card__desc">Живая музыка, авторские коктейли и ужин при свечах.</p>
+        </article>
+        <article class="event-card">
+          <img src="img/vino-bg.jpg" alt="Дегустация вин" class="event-card__img">
+          <div class="event-card__date">29 мая · 18:00</div>
+          <h3 class="event-card__title">Дегустация вин</h3>
+          <p class="event-card__desc">Сомелье познакомит с лучшими позициями нашей карты.</p>
+        </article>
+        <article class="event-card">
+          <img src="img/private-bg.jpg" alt="Закрытый ужин" class="event-card__img">
+          <div class="event-card__date">5 июня · 20:00</div>
+          <h3 class="event-card__title">Закрытый ужин</h3>
+          <p class="event-card__desc">Авторское меню шеф-повара на 20 персон. Запись обязательна.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section about">
+      <div class="about__inner">
+        <img src="img/vnytri-bg.jpg" alt="Интерьер кафе FONTANKA" class="about__inner-bg">
+        <div>
+          <span class="section__label">О нас</span>
+          <h2 class="section__title">Место, где хочется возвращаться</h2>
+          <p class="about__text">
+            FONTANKA — это небольшое кафе в самом сердце Петербурга, на набережной реки Фонтанки.
+            С 2008 года мы готовим европейскую кухню из сезонных продуктов, поддерживаем
+            уютную атмосферу и встречаем каждого гостя как давнего знакомого.
+          </p>
+          <p class="about__text">
+            Наш шеф-повар обновляет меню каждый сезон — вы всегда найдёте что-то новое
+            и неожиданное. Мы не гонимся за трендами, но следим за качеством.
+          </p>
+          <a href="services.html" class="btn btn--outline">Посмотреть меню</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages section">
+      <div class="section__head">
+        <span class="section__label">Почему мы</span>
+        <h2 class="section__title">Наши преимущества</h2>
+      </div>
+      <div class="advantages__grid">
+        <div class="advantage">
+          <div class="advantage__num">18</div>
+          <div class="advantage__title">Лет на рынке</div>
+          <p class="advantage__desc">Открылись в 2008, пережили несколько кризисов и стали только лучше.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__num">40+</div>
+          <div class="advantage__title">Позиций в меню</div>
+          <p class="advantage__desc">Завтраки, обеды, ужины, детское меню и сезонные специалитеты.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__num">7</div>
+          <div class="advantage__title">Дней в неделю</div>
+          <p class="advantage__desc">Работаем без выходных с 9:00 до 23:00, принимаем гостей на завтрак.</p>
+        </div>
+        <div class="advantage">
+          <div class="advantage__num">60</div>
+          <div class="advantage__title">Посадочных мест</div>
+          <p class="advantage__desc">Основной зал, летняя терраса и отдельный кабинет для событий.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <div class="footer__logo">FONT<span>A</span>NKA</div>
+      <p class="footer__tagline">Кафе на Фонтанке с 2008</p>
+    </div>
+    <div class="footer__col">
+      <h4>Контакты</h4>
+      <p>Наб. реки Фонтанки, 90</p>
+      <p>+7 (812) 713-19-45</p>
+      <span>hello@fontanka.cafe</span>
+    </div>
+    <div class="footer__col">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a>
+      <a href="services.html">Меню и бронирование</a>
+      <a href="registration.html">Личный кабинет</a>
+    </div>
+    <div class="footer__col">
+      <h4>Режим работы</h4>
+      <p>Пн–Пт: 9:00 – 23:00</p>
+      <p>Сб–Вс: 10:00 – 00:00</p>
+    </div>
+    <div class="footer__copy">
+      &copy; 2026 FONTANKA. Все права защищены.
+    </div>
+  </footer>
+
+  <div class="cookie" id="cookie-banner">
+    <p class="cookie__text">Мы используем файлы cookie для корректной работы сайта. Продолжая использование сайта, вы
+      соглашаетесь с их применением.</p>
+    <button class="cookie__btn" id="cookie-accept">Принять</button>
+  </div>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var link = document.getElementById('account-link');
+      var user = getCurrentUser();
+      if (user) {
+        link.textContent = user.name;
+        link.href = 'account.html';
+      }
+    });
+  </script>
+</body>
+
+</html>

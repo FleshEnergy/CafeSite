@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню и бронирование — FONTANKA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header__logo">FONT<span>A</span>NKA</a>
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link">Главная</a>
+      <a href="services.html" class="header__nav-link header__nav-link--active">Меню</a>
+      <a href="services.html#schedule" class="header__nav-link">Расписание</a>
+      <a href="services.html#booking" class="header__nav-link">Бронирование</a>
+      <a href="registration.html" class="header__nav-link" id="account-link">Войти</a>
+    </nav>
+    <a href="services.html#booking" class="header__btn btn">Забронировать</a>
+    <button class="header__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">Главная</a>
+    <a href="services.html" class="mobile-menu__link">Меню</a>
+    <a href="services.html#schedule" class="mobile-menu__link">Расписание</a>
+    <a href="services.html#booking" class="mobile-menu__link">Бронирование</a>
+    <a href="registration.html" class="mobile-menu__link">Войти</a>
+  </div>
+
+  <main>
+
+
+    <section class="section" id="menu">
+      <div class="section__head">
+        <span class="section__label">Кухня</span>
+        <h1 class="section__title">Наше меню</h1>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="menu-tab menu-tab--active" data-tab="hot">Горячее</button>
+        <button class="menu-tab" data-tab="cold">Закуски</button>
+        <button class="menu-tab" data-tab="soup">Супы</button>
+        <button class="menu-tab" data-tab="dessert">Десерты</button>
+        <button class="menu-tab" data-tab="drinks">Напитки</button>
+      </div>
+
+
+      <div class="menu-section" data-section="hot">
+        <div class="menu-grid">
+          <div class="menu-card">
+
+            <img src="img/duck.jpg" alt="Утиная грудка" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Утиная грудка</div>
+              <div class="menu-card__desc">Соус из апельсина, карамелизованный лук</div>
+              <span class="menu-card__price">890 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/steak.jpg" alt="Стейк рибай" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Стейк рибай</div>
+              <div class="menu-card__desc">Говядина зернового откорма, картофель гратен</div>
+              <span class="menu-card__price">1 490 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/salmon.jpg" alt="Лосось на гриле" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Лосось на гриле</div>
+              <div class="menu-card__desc">Спаржа, лимонное масло</div>
+              <span class="menu-card__price">990 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/chicken.jpg" alt="Куриное конфи" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Куриное конфи</div>
+              <div class="menu-card__desc">Томлёная ножка, пюре из сельдерея</div>
+              <span class="menu-card__price">650 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="menu-section" data-section="cold" style="display:none;">
+        <div class="menu-grid">
+          <div class="menu-card">
+
+            <img src="img/carpaccio.jpg" alt="Карпаччо" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Карпаччо из говядины</div>
+              <div class="menu-card__desc">Пармезан, руккола, каперсы</div>
+              <span class="menu-card__price">490 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/cheese.jpg" alt="Сырная тарелка" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Сырная тарелка</div>
+              <div class="menu-card__desc">5 видов сыра, виноград, мёд, грецкий орех</div>
+              <span class="menu-card__price">720 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="menu-section" data-section="soup" style="display:none;">
+        <div class="menu-grid">
+          <div class="menu-card">
+
+            <img src="img/pumpkin.jpg" alt="Тыквенный суп" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Крем-суп из тыквы</div>
+              <div class="menu-card__desc">Имбирь, кокосовое молоко, семечки</div>
+              <span class="menu-card__price">320 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/onion.jpg" alt="Луковый суп" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Луковый суп</div>
+              <div class="menu-card__desc">По-французски, гренки, грюйер</div>
+              <span class="menu-card__price">380 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="menu-section" data-section="dessert" style="display:none;">
+        <div class="menu-grid">
+          <div class="menu-card">
+
+            <img src="img/tiramisu.jpg" alt="Тирамису" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Тирамису</div>
+              <div class="menu-card__desc">Маскарпоне, савоярди, эспрессо</div>
+              <span class="menu-card__price">290 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/fondan.jpg" alt="Фондан" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Шоколадный фондан</div>
+              <div class="menu-card__desc">Жидкая начинка, ванильное мороженое</div>
+              <span class="menu-card__price">340 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="menu-section" data-section="drinks" style="display:none;">
+        <div class="menu-grid">
+          <div class="menu-card">
+
+            <img src="img/lemonade.jpg" alt="Лимонад" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Авторский лимонад</div>
+              <div class="menu-card__desc">Сезонные ягоды, мята, газировка</div>
+              <span class="menu-card__price">220 ₽</span>
+            </div>
+          </div>
+          <div class="menu-card">
+
+            <img src="img/espresso.jpg" alt="Эспрессо" class="menu-card__img">
+            <div class="menu-card__body">
+              <div class="menu-card__title">Эспрессо</div>
+              <div class="menu-card__desc">Арабика, средняя обжарка</div>
+              <span class="menu-card__price">120 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pagination">
+        <button class="pagination__btn pagination__btn--active">1</button>
+        <button class="pagination__btn">2</button>
+        <button class="pagination__btn">3</button>
+      </div>
+    </section>
+
+
+    <section class="section" id="schedule"
+      style="background-color: var(--color-surface); border-top: 1px solid var(--color-border);">
+      <div class="section__head">
+        <span class="section__label">Режим работы</span>
+        <h2 class="section__title">Расписание</h2>
+      </div>
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>День</th>
+            <th>Открытие</th>
+            <th>Закрытие</th>
+            <th>Статус</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Понедельник</td>
+            <td>09:00</td>
+            <td>23:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+          <tr>
+            <td>Вторник</td>
+            <td>09:00</td>
+            <td>23:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+          <tr>
+            <td>Среда</td>
+            <td>09:00</td>
+            <td>23:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+          <tr>
+            <td>Четверг</td>
+            <td>09:00</td>
+            <td>23:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+          <tr>
+            <td>Пятница</td>
+            <td>09:00</td>
+            <td>00:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+          <tr>
+            <td>Суббота</td>
+            <td>10:00</td>
+            <td>00:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+          <tr>
+            <td>Воскресенье</td>
+            <td>10:00</td>
+            <td>23:00</td>
+            <td class="schedule-table__open">Открыто</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+
+    <section class="section" id="booking">
+      <div class="section__head">
+        <span class="section__label">Стол</span>
+        <h2 class="section__title">Забронировать</h2>
+      </div>
+      <div class="booking-form">
+        <div id="booking-alert" class="alert" style="margin-bottom: 16px;"></div>
+        <form id="booking-form" class="form">
+          <div class="form__group">
+            <label class="form__label" for="b-name">Ваше имя</label>
+            <input class="form__input" type="text" name="name" id="b-name" placeholder="Иван Петров">
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="b-phone">Телефон</label>
+            <input class="form__input" type="text" name="phone" id="b-phone" placeholder="+7 (___) ___-__-__">
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="b-date">Дата</label>
+              <input class="form__input" type="date" name="date" id="b-date">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="b-time">Время</label>
+              <select class="form__select" name="time" id="b-time">
+                <option value="">Выберите</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+                <option>19:00</option>
+                <option>20:00</option>
+                <option>21:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="b-guests">Гостей</label>
+            <select class="form__select" name="guests" id="b-guests">
+              <option value="">Выберите</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7–10</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="b-comment">Комментарий</label>
+            <textarea class="form__textarea" name="comment" id="b-comment" placeholder="Особые пожелания..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Забронировать</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <div class="footer__logo">FONT<span>A</span>NKA</div>
+      <p class="footer__tagline">Кафе на Фонтанке с 2008</p>
+    </div>
+    <div class="footer__col">
+      <h4>Контакты</h4>
+      <p>Наб. реки Фонтанки, 90</p>
+      <p>+7 (812) 713-19-45</p>
+      <span>hello@fontanka.cafe</span>
+    </div>
+    <div class="footer__col">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a>
+      <a href="services.html">Меню и бронирование</a>
+      <a href="registration.html">Личный кабинет</a>
+    </div>
+    <div class="footer__copy">&copy; 2026 FONTANKA. Все права защищены.</div>
+  </footer>
+
+
+  <div class="cookie" id="cookie-banner">
+    <p class="cookie__text">Мы используем файлы cookie для корректной работы сайта. Продолжая использование сайта, вы
+      соглашаетесь с их применением.</p>
+    <button class="cookie__btn" id="cookie-accept">Принять</button>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

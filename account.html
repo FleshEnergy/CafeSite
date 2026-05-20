@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — FONTANKA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header__logo">FONT<span>A</span>NKA</a>
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link">Главная</a>
+      <a href="services.html" class="header__nav-link">Меню</a>
+      <a href="services.html#schedule" class="header__nav-link">Расписание</a>
+      <a href="services.html#booking" class="header__nav-link">Бронирование</a>
+    </nav>
+    <button class="header__btn btn" data-action="logout">Выйти</button>
+    <button class="header__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">Главная</a>
+    <a href="services.html" class="mobile-menu__link">Меню</a>
+    <a href="services.html#schedule" class="mobile-menu__link">Расписание</a>
+    <a href="services.html#booking" class="mobile-menu__link">Бронирование</a>
+  </div>
+
+  <div class="account-layout">
+
+    <aside class="account-sidebar">
+      <div class="account-sidebar__user">
+        <div class="account-sidebar__name" data-user-name>—</div>
+        <div class="account-sidebar__email" data-user-email>—</div>
+      </div>
+      <nav>
+        <span class="account-nav__item account-nav__item--active" data-section="bookings">Мои бронирования</span>
+        <span class="account-nav__item" data-section="profile">Профиль</span>
+        <span class="account-nav__item" data-action="logout">Выйти</span>
+      </nav>
+    </aside>
+
+    <main class="account-content">
+
+      <section class="account-section account-section--active" id="section-bookings">
+        <h2 class="account-section__title">Мои бронирования</h2>
+        <div id="bookings-list"></div>
+        <div style="margin-top: 24px;">
+          <span class="btn btn--outline" onclick="window.location.href='services.html#booking'">Забронировать
+            стол</span>
+        </div>
+      </section>
+
+      <section class="account-section" id="section-profile">
+        <h2 class="account-section__title">Редактировать профиль</h2>
+        <div id="profile-alert" class="alert" style="margin-bottom: 16px;"></div>
+        <form id="profile-form" class="form" style="max-width: 400px;">
+          <div class="form__group">
+            <label class="form__label" for="profile-name">Имя</label>
+            <input class="form__input" type="text" name="name" id="profile-name">
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="profile-email">Email</label>
+            <input class="form__input" type="text" name="email" id="profile-email">
+          </div>
+          <button type="submit" class="btn btn--primary">Сохранить</button>
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <div class="footer__logo">FONT<span>A</span>NKA</div>
+      <p class="footer__tagline">Кафе на Фонтанке с 2008</p>
+    </div>
+    <div class="footer__copy">&copy; 2026 FONTANKA. Все права защищены.</div>
+  </footer>
+
+
+  <div class="cookie" id="cookie-banner">
+    <p class="cookie__text">Мы используем файлы cookie для корректной работы сайта. Продолжая использование сайта, вы
+      соглашаетесь с их применением.</p>
+    <button class="cookie__btn" id="cookie-accept">Принять</button>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

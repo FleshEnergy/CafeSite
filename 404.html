@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — FONTANKA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header__logo">FONT<span>A</span>NKA</a>
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link">Главная</a>
+      <a href="services.html" class="header__nav-link">Меню</a>
+      <a href="services.html#schedule" class="header__nav-link">Расписание</a>
+      <a href="services.html#booking" class="header__nav-link">Бронирование</a>
+      <a href="registration.html" class="header__nav-link" id="account-link">Войти</a>
+    </nav>
+    <a href="services.html#booking" class="header__btn btn">Забронировать</a>
+    <button class="header__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">Главная</a>
+    <a href="services.html" class="mobile-menu__link">Меню</a>
+    <a href="services.html#schedule" class="mobile-menu__link">Расписание</a>
+    <a href="services.html#booking" class="mobile-menu__link">Бронирование</a>
+    <a href="registration.html" class="mobile-menu__link">Войти</a>
+  </div>
+
+  <main class="not-found">
+    <div>
+      <div class="not-found__num">404</div>
+      <h1 class="not-found__title">Страница не найдена</h1>
+      <p class="not-found__desc">Такой страницы не существует.<br>Проверьте адрес или вернитесь на главную.</p>
+      <span class="btn btn--primary" onclick="window.location.href='index.html'">Вернуться на главную</span>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <div class="footer__logo">FONT<span>A</span>NKA</div>
+      <p class="footer__tagline">Кафе на Фонтанке с 2008</p>
+    </div>
+    <div class="footer__copy">&copy; 2026 FONTANKA. Все права защищены.</div>
+  </footer>
+
+
+  <div class="cookie" id="cookie-banner">
+    <p class="cookie__text">Мы используем файлы cookie для корректной работы сайта. Продолжая использование сайта, вы
+      соглашаетесь с их применением.</p>
+    <button class="cookie__btn" id="cookie-accept">Принять</button>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
